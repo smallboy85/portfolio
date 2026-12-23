@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.rmque.portfolio-tunnel</string>
+  <key>ProgramArguments</key><array>
+    <string>/Users/rogelioquevedo/.local/bin/cloudflared</string>
+    <string>tunnel</string>
+    <string>--no-autoupdate</string>
+    <string>--config</string>
+    <string>/Users/rogelioquevedo/.cloudflared/rmque-portfolio.yml</string>
+    <string>run</string>
+    <string>56adb4d8-f510-47db-a25d-433f405b0340</string>
+  </array>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardOutPath</key><string>/Users/rogelioquevedo/.local/state/portfolio-site/tunnel.log</string>
+  <key>StandardErrorPath</key><string>/Users/rogelioquevedo/.local/state/portfolio-site/tunnel.log</string>
+</dict></plist>
