@@ -539,3 +539,17 @@ img, svg { max-width: 100%; }
   .tandem-grid { grid-template-columns: 1fr; }
   .org-lanes { grid-template-columns: 1fr; }
 }
+
+/* LinkedIn newsletter subscribe pill (CONNECT block) */
+.newsletter-pill {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #0A66C2;
+  color: #fff !important;
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .01em;
+  transition: filter .2s ease;
+}
+.newsletter-pill:hover { filter: brightness(1.15); }
