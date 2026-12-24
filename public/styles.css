@@ -498,3 +498,42 @@ img, svg { max-width: 100%; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .has-motion .reveal, .has-motion .reveal.is-visible { opacity: 1; transform: none; }
 }
+
+/* ── team tandems + live working chart ─────────────────────────────── */
+.section-tandems { border-top: 1px solid rgba(183,201,225,.06); background: radial-gradient(ellipse at 84% 40%, rgba(49,76,120,.1), transparent 42%); }
+.tandem-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px; }
+.t-card { position: relative; padding: 22px 20px 24px; border: 1px solid rgba(183,201,225,.13); border-radius: 7px; background: linear-gradient(150deg, rgba(19,28,43,.88), rgba(10,15,24,.92)); transition: transform .24s var(--ease), border-color .24s ease, background .24s ease; }
+.t-card:hover { transform: translateY(-4px); border-color: rgba(121,242,220,.35); background: linear-gradient(150deg, rgba(22,38,49,.95), rgba(11,17,28,.96)); }
+.t-symbol { display: grid; width: 42px; height: 42px; place-items: center; margin-bottom: 16px; border: 1px solid rgba(121,242,220,.25); border-radius: 50% 50% 50% 12px; font-size: 1.25rem; box-shadow: inset 0 0 20px rgba(121,242,220,.06); }
+.t-symbol--warm { border-color: rgba(242,201,154,.28); box-shadow: inset 0 0 20px rgba(242,201,154,.05); }
+.t-symbol--violet { border-color: rgba(169,139,255,.3); box-shadow: inset 0 0 20px rgba(169,139,255,.06); }
+.t-duo { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.t-duo span { font-family: var(--mono); font-size: .52rem; letter-spacing: .12em; color: var(--aqua); border: 1px solid rgba(121,242,220,.3); border-radius: 3px; padding: 4px 9px; }
+.t-card h3 { margin: 0 0 8px; color: #f0f2f5; font-size: 1.05rem; font-weight: 620; letter-spacing: -.035em; }
+.t-card p { margin: 0; color: #9eabbd; font-size: .82rem; line-height: 1.75; }
+.section-orgchart { border-top: 1px solid rgba(183,201,225,.06); background: linear-gradient(180deg, rgba(17,24,38,.28), transparent 40%); }
+.org { max-width: 860px; margin: 0 auto; }
+.org-node { max-width: 440px; margin: 0 auto; padding: 18px 22px; text-align: center; border: 1px solid rgba(183,201,225,.16); border-radius: 7px; background: linear-gradient(150deg, rgba(19,28,43,.9), rgba(10,15,24,.94)); }
+.org-node h3 { margin: 0 0 5px; color: #f0f2f5; font-size: .98rem; font-weight: 620; letter-spacing: -.03em; }
+.org-node p { margin: 0; color: #8e9bad; font-size: .76rem; line-height: 1.65; }
+.org-node--director { border-color: rgba(242,201,154,.4); box-shadow: 0 0 24px rgba(242,201,154,.08); }
+.org-node--quebot { border-color: rgba(121,242,220,.4); }
+.org-stem { width: 1px; height: 26px; margin: 0 auto; background: rgba(183,201,225,.2); }
+.org-lanes { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid rgba(183,201,225,.2); }
+.org-lane { position: relative; padding: 0 5px; }
+.org-lane::before { content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 1px; height: 22px; background: rgba(183,201,225,.2); }
+.org-lane h4 { margin: 30px 0 8px; text-align: center; font-family: var(--mono); font-size: .52rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #f2c99a; }
+.org-agent { margin: 0 auto 8px; padding: 10px 6px; text-align: center; border: 1px solid rgba(183,201,225,.14); border-radius: 5px; background: rgba(8,13,22,.7); color: #e8edf4; font-family: var(--mono); font-size: .62rem; letter-spacing: .08em; }
+.org-agent span { display: block; margin-top: 3px; color: #78879b; font-size: .48rem; letter-spacing: .04em; text-transform: none; }
+.org-foot { max-width: 620px; margin: 24px auto 0; text-align: center; color: #8794a8; font-size: .78rem; line-height: 1.7; }
+@media (max-width: 860px) {
+  .tandem-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .org-lanes { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; border-top: none; }
+  .org-lane { border: 1px dashed rgba(183,201,225,.16); border-radius: 6px; padding: 14px 10px; }
+  .org-lane::before { display: none; }
+  .org-lane h4 { margin-top: 0; }
+}
+@media (max-width: 520px) {
+  .tandem-grid { grid-template-columns: 1fr; }
+  .org-lanes { grid-template-columns: 1fr; }
+}
