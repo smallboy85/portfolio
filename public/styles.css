@@ -193,6 +193,8 @@ img, svg { max-width: 100%; }
 .agent-card h3 { clear: both; margin: 16px 0 0; color: #f0f2f5; font-size: 1.13rem; font-weight: 620; letter-spacing: -.035em; }
 .agent-role { margin: 1px 0 10px !important; color: var(--aqua) !important; font-size: .72rem !important; font-weight: 600; }
 .agent-card p { margin: 0; color: #96a3b5; font-size: .78rem; line-height: 1.72; }
+.agent-chat { display: inline-block; margin-top: 12px; padding: 7px 13px; border: 1px solid rgba(121,242,220,.3); border-radius: 999px; color: var(--aqua); font-size: .72rem; font-weight: 600; text-decoration: none; transition: background .2s ease, border-color .2s ease, color .2s ease; }
+.agent-chat:hover, .agent-chat:focus-visible { background: rgba(121,242,220,.12); border-color: rgba(121,242,220,.6); color: #dffff8; }
 .agent-footnote { display: flex; align-items: center; gap: 10px; margin: 25px 0 0; color: #8794a8; font-size: .78rem; }
 .tiny-status { width: 6px; height: 6px; flex: 0 0 auto; }
 
