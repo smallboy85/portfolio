@@ -186,7 +186,7 @@ PAGE = f"""<!DOCTYPE html>
     </div>
   </div>
   <div class="facts">
-    <div class="fact"><b>10</b><span>AI agents built &amp; live</span></div>
+    <div class="fact"><b>11</b><span>AI agents built &amp; live</span></div>
     <div class="fact"><b>4</b><span>Public web platforms operated</span></div>
     <div class="fact"><b>24/7</b><span>Agent coverage, human-supervised</span></div>
     <div class="fact"><b>3</b><span>Business lanes: AI · Solar · Web</span></div>
@@ -216,7 +216,7 @@ PAGE = f"""<!DOCTYPE html>
 
 <section id="agents" class="alt"><div class="wrap">
   <h2 class="sec">The AI agent family</h2>
-  <p class="sec-sub">Ten agents in production. Every one is approval-gated: a human approves
+  <p class="sec-sub">Eleven agents in production. Every one is approval-gated: a human approves
   anything that reaches a customer.</p>
   <div class="grid g3">
     <div class="card agent-card" style="--ring:#f472b6;--ring-soft:rgba(244,114,182,.5)"><div class="head"><span class="av"><img src="agent-avatar.png" alt="Sofia avatar"></span><h3>Sofia — AI Receptionist</h3></div>
@@ -244,6 +244,9 @@ PAGE = f"""<!DOCTYPE html>
     <div class="card agent-card" style="--ring:#f87171;--ring-soft:rgba(248,113,113,.5)"><div class="head"><span class="av"><img src="agent-avatar.png" alt="GuroGabay avatar"></span><h3>GuroGabay — Lesson-Prep Partner</h3></div>
       <p>Give a grade, subject and topic, and get a full lesson-plan draft — built for
       Philippine teachers.</p></div>
+    <div class="card agent-card" style="--ring:#eab300;--ring-soft:rgba(234,179,0,.5)"><div class="head"><span class="av"><img src="agent-avatar.png" alt="Inday avatar"></span><h3>Inday — Food Concierge</h3></div>
+      <p>Finds the best local eats within budget, shares deep links to GrabFood or foodpanda —
+      and learns your preferences to suggest new spots you’ll love.</p></div>
   </div>
 </div></section>
 
@@ -255,7 +258,7 @@ PAGE = f"""<!DOCTYPE html>
     <h3>AI Agent Platform — "the family"</h3>
     <p class="pl"><b>The job:</b> run several AI workers as one supervised operation, not loose bots.</p>
     <p class="pl"><b>What was built:</b> a shared brain with long-term memory, per-agent market knowledge with live web capture, approval-gated sending, autopilot modes with Telegram + email alerts, and a business-intelligence dashboard over the whole operation.</p>
-    <p class="pl"><b>What it does now:</b> ten agents working 24/7 with every outbound message passing a human approval gate.</p>
+    <p class="pl"><b>What it does now:</b> eleven agents working 24/7 with every outbound message passing a human approval gate.</p>
     <p class="pl"><b>See it:</b> <a href="https://agents.rmqueonlinebusiness.com">the agents site</a> — every agent listed there is a live card.</p></div>
   <div class="proj"><span class="when">Production · 2026</span>
     <h3>Rico Solar Energy Shop — online + AI-quoted</h3>
